@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manikantaiah Jangam Portfolio</title>
+<meta name="description" content="Python and Django developer building secure, data-driven applications. Projects in encryption, MySQL and deep learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Plan: one dark world, "signal in a neural field". Teal is the only accent; amber marks the single live detail per section. Hero canvas is the one bold move. */
+:root{--bg:#071219;--panel:#0d1f2b;--panel2:#112a39;--line:#1c3647;--ink:#e8f3f6;--mute:#8fa9b6;--accent:#4fd1c5;--signal:#ffb454;--display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'Instrument Sans','Segoe UI',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.08}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<style>
+#progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--accent);z-index:60}
+nav.top{position:sticky;top:0;z-index:50;background:rgba(7,18,25,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.mark{font-family:var(--display);font-weight:800;font-size:1.05rem;text-decoration:none;letter-spacing:-.01em}
+.mark span{color:var(--accent)}
+.mark{white-space:nowrap}
+nav.top ul{display:flex;gap:22px;list-style:none;font-size:.92rem;color:var(--mute)}
+nav.top ul a{text-decoration:none;transition:color .2s}
+nav.top ul a:hover{color:var(--ink)}
+@media (max-width:900px){nav.top ul li:nth-child(n+5){display:none}}
+@media (max-width:640px){nav.top ul li:nth-child(n+3){display:none}nav.top .mark{font-size:.98rem}}
+</style>
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <ul>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#proof">Proof</a></li>
+      <li><a href="#tracks">Tracks</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#github">GitHub</a></li>
+      <li><a href="#certs">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="mark" href="#top" aria-label="Manikantaiah Jangam, back to top">Manikantaiah <span>Jangam</span></a>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#net{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 25% 45%,rgba(7,18,25,.78),rgba(7,18,25,0) 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-top:72px;padding-bottom:72px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.2vw,4.1rem);font-weight:800;letter-spacing:-.03em;max-width:14ch;margin:14px 0 22px}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.hero h1 .w>span{display:inline-block}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),#b8fff6,var(--signal),var(--accent));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:-300% 0}}
+.portrait{position:relative;justify-self:end;width:min(340px,100%)}
+.portrait::before{content:"";position:absolute;inset:-18% -14%;background:radial-gradient(closest-side,rgba(79,209,197,.28),rgba(79,209,197,0));animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.08);opacity:.7}}
+.frame{position:relative;border-radius:170px 170px 30px 30px;padding:3px;overflow:hidden}
+.frame::before{content:"";position:absolute;inset:-60%;background:conic-gradient(var(--accent),transparent 25%,var(--signal),transparent 60%,var(--accent));animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.frame img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 10%;border-radius:167px 167px 27px 27px;background:radial-gradient(circle at 50% 28%,#22737a 0%,#10343f 55%,#0b1f2b 100%)}
+.fchip{position:absolute;font-family:var(--mono);font-size:.76rem;padding:6px 12px;border-radius:999px;background:rgba(7,18,25,.86);border:1px solid var(--line);backdrop-filter:blur(6px);animation:float 5s ease-in-out infinite}
+.fchip.c1{top:14%;left:-14%;color:var(--accent)}
+.fchip.c2{top:44%;right:-12%;animation-delay:-1.6s}
+.fchip.c3{bottom:20%;left:-10%;color:var(--signal);animation-delay:-3.2s}
+@keyframes float{50%{transform:translateY(-10px)}}
+.badge{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.82rem;font-weight:600;padding:8px 16px;border-radius:999px;background:var(--panel);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#5be28a;animation:ping2 2s infinite}
+@keyframes ping2{70%{box-shadow:0 0 0 8px rgba(91,226,138,0)}0%{box-shadow:0 0 0 0 rgba(91,226,138,.6)}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:44px}.portrait{order:-1;justify-self:start;width:210px}.fchip.c1{left:auto;right:-30%}.fchip.c3{left:auto;right:-26%}.fchip.c2{right:auto;left:104%}}
+.hero p.lede{max-width:56ch;color:#c4d6de;font-size:1.1rem}
+.role{display:inline-flex;gap:10px;align-items:center;margin-top:26px;font-family:var(--mono);font-size:.9rem;border:1px solid var(--line);background:rgba(13,31,43,.8);padding:8px 14px;border-radius:999px}
+.role i{width:8px;height:8px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 0 rgba(255,180,84,.6);animation:ping 2s infinite}
+.role b{color:var(--accent);font-weight:500;display:inline-block;min-width:9.5ch}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(255,180,84,0)}100%{box-shadow:0 0 0 0 rgba(255,180,84,0)}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:8px;font-weight:600;font-size:.95rem;text-decoration:none;border:1px solid var(--line);background:rgba(13,31,43,.8);transition:transform .2s,border-color .2s,background .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:#04201d;border-color:var(--accent)}
+.btn.primary:hover{background:#7ae6db}
+.hero .copy>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .copy>*:nth-child(3){animation-delay:.3s}.hero .copy>*:nth-child(4){animation-delay:.4s}.hero .copy>*:nth-child(5){animation-delay:.5s}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:130%}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+</style>
+<header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+   <div class="copy">
+    <span class="eyebrow">Python · Django · Data</span>
+    <h1 aria-label="I build secure, data-driven software in Python."><span class="w"><span>I</span></span> <span class="w"><span>build</span></span> <span class="w"><span><em>secure</em>,</span></span> <span class="w"><span>data-driven</span></span> <span class="w"><span>software</span></span> <span class="w"><span>in</span></span> <span class="w"><span>Python.</span></span></h1>
+    <p class="lede">Computer Science and Design graduate from Santhiram Engineering College. I connect databases, ciphers and machine learning models to interfaces that keep working when the input goes wrong.</p>
+    <div class="role" aria-live="polite"><i></i><span>Open to</span><b id="rot">Python Developer</b></div>
+    <div class="cta">
+      <a class="btn primary" href="#work">See my projects</a>
+      <a class="btn" href="https://github.com/Manikantaiah-jangam" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+   </div>
+   <div class="portrait">
+     <div class="frame"><img src="photo-cutout.png" alt="Portrait of Manikantaiah Jangam in a navy blazer and light blue shirt" width="640" height="960" fetchpriority="high"></div>
+     <span class="fchip c1">Python</span><span class="fchip c2">Django</span><span class="fchip c3">SQL</span>
+     <div class="badge"><i></i>Open to work</div>
+   </div>
+  </div>
+</header>
+
+<style>
+.ticker{overflow:hidden;border-bottom:1px solid var(--line);background:var(--bg);padding:14px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;gap:34px;animation:scroll 38s linear infinite;font-family:var(--mono);font-size:.84rem;color:var(--mute)}
+.ticker:hover .track{animation-play-state:paused}
+.track span{white-space:nowrap}.track span::before{content:"◆";color:var(--accent);margin-right:34px;font-size:.6rem;vertical-align:middle}
+@keyframes scroll{to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<style>
+.stats{border-bottom:1px solid var(--line);background:var(--panel)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:26px 20px 26px 0;border-right:1px solid var(--line);padding-left:20px}
+.stat:first-child{padding-left:0}
+.stat:last-child{border-right:0}
+.stat strong{display:block;font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.3rem);font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.stat:first-child strong{color:var(--signal)}
+.stat span{display:block;font-size:.85rem;color:var(--mute);line-height:1.35;margin-top:4px;max-width:24ch}
+@media (max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr}.stat{padding:18px 14px;border-bottom:1px solid var(--line)}.stat:nth-child(2n){border-right:0}.stat:first-child{padding-left:14px}.stat:nth-child(n+3){border-bottom:0}}
+</style>
+<section class="stats" aria-label="Highlights">
+  <div class="wrap">
+    <div class="stat"><strong data-count="1213">1213</strong><span>Global rank, TCS CodeVita Season 13, Round 2</span></div>
+    <div class="stat"><strong data-count="3">3</strong><span>Projects with public source on GitHub</span></div>
+    <div class="stat"><strong>AES-256</strong><span>GCM encryption inside GetStego</span></div>
+    <div class="stat"><strong>5 breeds</strong><span>Classified by a MobileNetV2 transfer-learning model</span></div>
+  </div>
+</section>
+
+<style>
+.section{padding:88px 0 0}
+.section h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;letter-spacing:-.025em;margin:10px 0 14px;max-width:20ch}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.about p{color:#c4d6de;max-width:60ch}
+.about p+p{margin-top:14px}
+.facts{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:22px;font-family:var(--mono);font-size:.84rem;line-height:1.9}
+.facts div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts dt{color:var(--mute)}.facts dd{text-align:right;color:var(--ink)}
+@media (max-width:820px){.about{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="section" id="about">
+  <div class="wrap about">
+    <div>
+      <span class="eyebrow">About</span>
+      <h2>Backend first, with a habit of testing the bad input.</h2>
+      <p>I finished my B.Tech in Computer Science and Design in 2026. My projects share one habit: wire a database, a model or a cipher to an interface, then make it hold up when someone types the wrong thing. That means parameterised SQL, rollbacks on failed writes and lockouts after five wrong passwords.</p>
+      <p>I am aiming at Python and Django developer roles, with data analysis as my second track. I am looking for a team where I can ship real features and learn from code review.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Primary track</dt><dd>Python / Django</dd></div>
+      <div><dt>Second track</dt><dd>Data analysis</dd></div>
+      <div><dt>Degree</dt><dd>B.Tech CSD, 2026</dd></div>
+      <div><dt>Languages</dt><dd>English, Hindi, Telugu</dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.work-head p{color:var(--mute);max-width:44ch}
+.cards{display:grid;gap:26px;margin-top:34px}
+.card{height:100%;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);border:1px solid var(--line);background:var(--panel);border-radius:18px;overflow:hidden;transition:border-color .25s,transform .25s;transform-style:preserve-3d}
+.card:hover{border-color:#2b5a73}
+.card:nth-child(even) .cover{order:2}
+.cover{position:relative;min-height:320px;background:var(--panel2)}
+.cover canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cover .tag{position:absolute;left:16px;bottom:14px;font-family:var(--mono);font-size:.72rem;color:#bfe9e4;background:rgba(7,18,25,.7);padding:4px 9px;border-radius:6px;border:1px solid var(--line)}
+.body{padding:30px 30px 28px;display:flex;flex-direction:column;gap:14px}
+.body h3{font-size:1.65rem;font-weight:700;letter-spacing:-.015em}
+.body .sum{color:#c4d6de}
+.body ul{list-style:none;display:grid;gap:9px;color:#aac0ca;font-size:.95rem}
+.body li{padding-left:18px;position:relative}
+.body li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+.chips span{font-family:var(--mono);font-size:.74rem;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.body a.src{margin-top:auto;align-self:flex-start;font-weight:600;font-size:.94rem;color:var(--accent);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.body a.src:hover{border-color:var(--accent)}
+@media (max-width:860px){.card{grid-template-columns:1fr}.card:nth-child(even) .cover{order:0}.cover{min-height:230px}.body{padding:24px 20px}}
+</style>
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <div><span class="eyebrow">Projects</span><h2>Three builds, each with the source on GitHub.</h2></div>
+      <p>Covers are generated in the browser from each project's own idea: bits, layers and rows.</p>
+    </div>
+    <div class="cards">
+
+      <div class="reveal"><article class="card" data-tilt>
+        <div class="cover"><canvas data-art="bits" aria-hidden="true"></canvas><span class="tag">cover: LSB bit plane</span></div>
+        <div class="body">
+          <span class="eyebrow">Major project · Cyber security</span>
+          <h3>GetStego</h3>
+          <p class="sum">A web app that hides encrypted messages inside images, audio and video, then extracts them with the same key.</p>
+          <ul>
+            <li>Embeds data in PNG and BMP images, WAV audio and video with least-significant-bit steganography, writing video with the lossless FFV1 codec so hidden bits survive.</li>
+            <li>Encrypts every message with AES-256-GCM before embedding, and checks the carrier file has enough capacity first.</li>
+            <li>Includes signup and login, user and admin roles, lockout after five failed attempts and an activity log.</li>
+            <li>Admin console built with Pandas: search, filter, lock, unlock, delete users, plus metrics and an activity timeline.</li>
+          </ul>
+          <div class="chips"><span>Python</span><span>Streamlit</span><span>OpenCV</span><span>NumPy</span><span>Pandas</span><span>PyCryptodome</span></div>
+          <a class="src" href="https://github.com/Manikantaiah-jangam/Getstego-Steganography-system" target="_blank" rel="noopener">View source on GitHub →</a>
+        </div>
+      </article></div>
+
+      <div class="reveal"><article class="card" data-tilt>
+        <div class="cover"><canvas data-art="net" aria-hidden="true"></canvas><span class="tag">cover: network layers</span></div>
+        <div class="body">
+          <span class="eyebrow">Minor project · Deep learning</span>
+          <h3>Dog Breed Identification</h3>
+          <p class="sum">A Flask web app where you upload a photo and a transfer-learning model names the breed.</p>
+          <ul>
+            <li>Trains a custom head (global pooling, Dense 128, Dropout 0.5, softmax) on a frozen, ImageNet-pretrained MobileNetV2.</li>
+            <li>Prepares 224 by 224 inputs with flip and zoom augmentation and an 80/20 training and validation split.</li>
+            <li>Recognises Beagle, Bulldog, German Shepherd, Labrador and Poodle.</li>
+            <li>Serves predictions through Flask pages for home, upload and result.</li>
+          </ul>
+          <div class="chips"><span>Python</span><span>TensorFlow</span><span>Keras</span><span>MobileNetV2</span><span>Flask</span><span>NumPy</span></div>
+          <a class="src" href="https://github.com/Manikantaiah-jangam/Dog-Breed-Identification" target="_blank" rel="noopener">View source on GitHub →</a>
+        </div>
+      </article></div>
+
+      <div class="reveal"><article class="card" data-tilt>
+        <div class="cover"><canvas data-art="rows" aria-hidden="true"></canvas><span class="tag">cover: table rows</span></div>
+        <div class="body">
+          <span class="eyebrow">Database project · SQL</span>
+          <h3>Student Management System</h3>
+          <p class="sum">A menu-driven application that manages student records in MySQL with the safeguards a real data layer needs.</p>
+          <ul>
+            <li>Full create, read, update and delete operations using parameterised queries, so user input never becomes SQL text.</li>
+            <li>Commit and rollback around every write, and connections closed in finally blocks.</li>
+            <li>Validates IDs and marks between 0 and 100, and asks before deleting a record.</li>
+            <li>Keeps credentials in environment variables with python-dotenv and database logic in its own module.</li>
+          </ul>
+          <div class="chips"><span>Python</span><span>MySQL</span><span>MySQL Connector</span><span>python-dotenv</span><span>SQL</span><span>Git</span></div>
+          <a class="src" href="https://github.com/Manikantaiah-jangam/student_management_system" target="_blank" rel="noopener">View source on GitHub →</a>
+        </div>
+      </article></div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.lead{color:#c4d6de;max-width:62ch}
+.claims{margin-top:30px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.claim{display:grid;grid-template-columns:1.2fr 1fr auto;gap:18px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);transition:background .25s}
+.claim:last-child{border-bottom:0}
+.claim:hover{background:var(--panel2)}
+.claim b{font-weight:600}
+.claim code{font-family:var(--mono);font-size:.8rem;color:var(--mute);word-break:break-all}
+.claim a{font-family:var(--mono);font-size:.78rem;color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:5px 12px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.claim a:hover{background:var(--accent);color:#04201d;border-color:var(--accent)}
+@media (max-width:760px){.claim{grid-template-columns:1fr;gap:6px}.claim a{justify-self:start;margin-top:4px}}
+.code{margin-top:34px;border:1px solid var(--line);border-radius:16px;background:#050e14;overflow:hidden}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:10px;border-bottom:1px solid var(--line);background:var(--panel)}
+.tab{font-family:var(--mono);font-size:.78rem;color:var(--mute);background:transparent;border:1px solid transparent;border-radius:8px;padding:8px 14px;cursor:pointer;transition:all .2s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:#04201d;background:var(--accent)}
+.pane{padding:20px 22px;animation:fadein .45s ease both}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}}
+.pane h3{font-size:1.1rem;font-weight:700;margin-bottom:6px}
+.pane p{color:var(--mute);font-size:.92rem;max-width:70ch;margin-bottom:14px}
+.pane pre{font-family:var(--mono);font-size:.8rem;line-height:1.7;overflow-x:auto;padding:16px;border-radius:10px;background:#071219;border:1px solid var(--line);color:#c7dbe2}
+.k{color:#ff9db1}.s{color:#ffd58a}.f{color:#7ae6db}.c{color:#5f7c8b}
+.flows{display:grid;gap:22px;margin-top:34px}
+.flow h3{font-family:var(--mono);font-size:.8rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.flow ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;counter-reset:st}
+.flow li{counter-increment:st;position:relative;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:14px 12px 14px;font-size:.88rem;line-height:1.35;animation:lit 7.5s ease-in-out infinite}
+.flow li::before{content:"0" counter(st);display:block;font-family:var(--mono);font-size:.7rem;color:var(--accent);margin-bottom:6px}
+.flow li:not(:last-child)::after{content:"";position:absolute;right:-11px;top:50%;width:11px;height:2px;background:var(--line)}
+.flow li:nth-child(1){animation-delay:0s}.flow li:nth-child(2){animation-delay:1.2s}.flow li:nth-child(3){animation-delay:2.4s}.flow li:nth-child(4){animation-delay:3.6s}.flow li:nth-child(5){animation-delay:4.8s}
+@keyframes lit{0%,22%,100%{border-color:var(--line);background:var(--panel);transform:none}6%,16%{border-color:var(--accent);background:#10333a;transform:translateY(-4px)}}
+@media (max-width:860px){.flow ol{grid-template-columns:1fr 1fr}.flow li:not(:last-child)::after{display:none}}
+</style>
+<section class="section" id="proof">
+  <div class="wrap">
+    <span class="eyebrow">Proof of work</span>
+    <h2>Read the code behind every claim.</h2>
+    <p class="lead">Each claim on this page maps to a file in a public repository. Open the file and check the line yourself.</p>
+    <div class="claims">
+      <div class="claim reveal"><b>Every message encrypted with AES-256-GCM</b><code>GetStego / stego_utils.py</code><a href="https://github.com/Manikantaiah-jangam/Getstego-Steganography-system/blob/main/stego_utils.py" target="_blank" rel="noopener">open file</a></div>
+      <div class="claim reveal"><b>Lockout after five failed logins, with an audit log</b><code>GetStego / app.py</code><a href="https://github.com/Manikantaiah-jangam/Getstego-Steganography-system/blob/main/app.py" target="_blank" rel="noopener">open file</a></div>
+      <div class="claim reveal"><b>Lossless FFV1 video output for embedded data</b><code>GetStego / stego_utils.py</code><a href="https://github.com/Manikantaiah-jangam/Getstego-Steganography-system/blob/main/stego_utils.py" target="_blank" rel="noopener">open file</a></div>
+      <div class="claim reveal"><b>Parameterised SQL with commit and rollback</b><code>Student Management / student_management_system.py</code><a href="https://github.com/Manikantaiah-jangam/student_management_system/blob/main/student_management_system.py" target="_blank" rel="noopener">open file</a></div>
+      <div class="claim reveal"><b>Database credentials read from environment variables</b><code>Student Management / db.py</code><a href="https://github.com/Manikantaiah-jangam/student_management_system/blob/main/db.py" target="_blank" rel="noopener">open file</a></div>
+      <div class="claim reveal"><b>Frozen MobileNetV2 with a custom classification head</b><code>Dog Breed / train.py</code><a href="https://github.com/Manikantaiah-jangam/Dog-Breed-Identification/blob/main/train.py" target="_blank" rel="noopener">open file</a></div>
+      <div class="claim reveal"><b>Flask routes for upload and prediction</b><code>Dog Breed / app.py</code><a href="https://github.com/Manikantaiah-jangam/Dog-Breed-Identification/blob/main/app.py" target="_blank" rel="noopener">open file</a></div>
+    </div>
+
+    <div class="code reveal">
+      <div class="tabs" role="tablist" aria-label="Code evidence">
+        <button class="tab" role="tab" aria-selected="true" data-i="0" id="t0">Encryption</button>
+        <button class="tab" role="tab" aria-selected="false" data-i="1" id="t1">Safe SQL</button>
+        <button class="tab" role="tab" aria-selected="false" data-i="2" id="t2">Model head</button>
+      </div>
+      <div class="pane" id="pane" role="tabpanel" aria-live="polite"></div>
+    </div>
+
+    <div class="flows">
+      <div class="flow reveal"><h3>GetStego: how a message travels</h3><ol><li>Secret key from the user</li><li>SHA-256 turns it into a 32-byte key</li><li>AES-256-GCM encrypts the message</li><li>Ciphertext becomes a bit stream</li><li>LSB embed into image, audio or video</li></ol></div>
+      <div class="flow reveal"><h3>Dog Breed: how a photo becomes a label</h3><ol><li>Photo uploaded in Flask</li><li>Resized to 224 by 224, scaled to 0–1</li><li>Frozen MobileNetV2 extracts features</li><li>Dense 128 and Dropout 0.5 head</li><li>Softmax picks one of 5 breeds</li></ol></div>
+      <div class="flow reveal"><h3>Student Management: how a record is written</h3><ol><li>Input typed in the menu</li><li>ID and marks validated</li><li>Parameterised SQL executed</li><li>Commit on success, rollback on error</li><li>Connection closed in finally</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.trk{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:28px;position:relative;overflow:hidden}
+.trk::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),transparent);transform-origin:left;animation:grow 1.2s ease both}
+.trk.b::before{background:linear-gradient(90deg,var(--signal),transparent)}
+@keyframes grow{from{transform:scaleX(0)}}
+.trk small{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.trk h3{font-size:1.55rem;font-weight:700;margin:6px 0 16px}
+.trk h4{font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;margin:18px 0 10px}
+.trk ul{list-style:none;display:grid;gap:10px;font-size:.94rem;color:#c4d6de}
+.trk li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.pill{font-family:var(--mono);font-size:.66rem;padding:3px 8px;border-radius:999px;margin-top:3px;white-space:nowrap}
+.pill.done{background:rgba(79,209,197,.14);color:var(--accent);border:1px solid rgba(79,209,197,.4)}
+.pill.next{background:rgba(255,180,84,.1);color:var(--signal);border:1px solid rgba(255,180,84,.4);animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 4px rgba(255,180,84,.12)}}
+@media (max-width:860px){.tracks{grid-template-columns:1fr}}
+</style>
+<section class="section" id="tracks">
+  <div class="wrap">
+    <span class="eyebrow">Career tracks</span>
+    <h2>Two directions, each backed by finished work.</h2>
+    <p class="lead">What I have already built for each role, and the next milestone I am working toward.</p>
+    <div class="tracks">
+      <div class="trk reveal">
+        <small>Primary track</small><h3>Python and Django developer</h3>
+        <h4>Evidence today</h4>
+        <ul>
+          <li><span class="pill done">built</span>Python OOP across three working projects.</li>
+          <li><span class="pill done">built</span>Authentication, user and admin roles, lockout and audit logging in GetStego.</li>
+          <li><span class="pill done">built</span>MySQL CRUD with transactions and parameterised queries.</li>
+          <li><span class="pill done">built</span>Flask routes that serve a trained deep learning model.</li>
+        </ul>
+        <h4>Next milestone</h4>
+        <ul><li><span class="pill next">next</span>Rebuild the student system with Django and DRF: JWT login, PostgreSQL, tests and a deployed API.</li></ul>
+      </div>
+      <div class="trk b reveal">
+        <small>Second track</small><h3>Data analyst</h3>
+        <h4>Evidence today</h4>
+        <ul>
+          <li><span class="pill done">built</span>Pandas filtering, metrics and activity timelines in the GetStego admin console.</li>
+          <li><span class="pill done">built</span>Data augmentation and a validation split in the Dog Breed model.</li>
+          <li><span class="pill done">built</span>SQL storage with validated inputs in the student system.</li>
+          <li><span class="pill done">earned</span>AI-Data Quality Analyst certification (PMKVY).</li>
+        </ul>
+        <h4>Next milestone</h4>
+        <ul><li><span class="pill next">next</span>A retail sales analysis with SQL, Pandas and a dashboard, published with written findings.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lab{margin-top:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,var(--panel),#0a1923);padding:28px}
+.lab header{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:end}
+.lab h3{font-size:1.5rem;font-weight:700}
+.lab p.note{color:var(--mute);font-size:.9rem;max-width:60ch;margin-top:8px}
+.lab label{font-family:var(--mono);font-size:.78rem;color:var(--mute);display:block;margin-bottom:6px}
+.lab input{font-family:var(--mono);font-size:1rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 14px;width:12ch}
+.lab input:focus{border-color:var(--accent);outline:none}
+.pixels{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px;margin-top:22px}
+.px{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font-family:var(--mono);font-size:.74rem}
+.sw{display:flex;height:34px;border-radius:6px;overflow:hidden;margin-bottom:8px}
+.sw i{flex:1}
+.px .ch{display:flex;justify-content:space-between;color:var(--mute);line-height:1.7}
+.px .ch b{font-weight:500;color:var(--ink)}
+.px .ch b.hit{color:var(--signal)}
+.verdict{margin-top:18px;font-family:var(--mono);font-size:.85rem;color:#bfe9e4}
+.bits{margin-top:18px;font-family:var(--mono);font-size:.86rem;color:var(--mute);word-break:break-all}
+.bits b{color:var(--accent);font-weight:500}
+</style>
+<section class="section" id="lab" aria-labelledby="labh">
+  <div class="wrap">
+    <div class="lab">
+      <header>
+        <div>
+          <span class="eyebrow">Interactive</span>
+          <h3 id="labh">See how LSB steganography hides a message</h3>
+          <p class="note">Type up to three characters. Each bit replaces the last bit of one colour channel. The colours before and after look identical. GetStego uses this idea, and encrypts the message with AES-256-GCM before embedding it.</p>
+        </div>
+        <div><label for="msg">Secret text (3 characters max)</label><input id="msg" value="Hi!" maxlength="3" autocomplete="off" spellcheck="false"></div>
+      </header>
+      <div class="bits" id="bits"></div>
+      <div class="pixels" id="pixels"></div>
+      <p class="verdict" id="verdict"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:30px}
+.sk{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:22px;transition:border-color .25s,transform .25s}
+.sk:hover{border-color:#2b5a73;transform:translateY(-3px)}
+.sk h3{font-family:var(--mono);font-size:.8rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sk ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{padding:5px 12px;border-radius:8px;background:var(--panel2);font-size:.9rem}
+.sk li.basic{color:var(--mute);background:transparent;border:1px dashed var(--line)}
+.legend{margin-top:16px;color:var(--mute);font-size:.85rem}
+</style>
+<section class="section" id="skills">
+  <div class="wrap">
+    <span class="eyebrow">Skills</span>
+    <h2>The stack I use, grouped by what it does.</h2>
+    <div class="skills">
+      <div class="sk"><h3>Backend</h3><ul><li>Python</li><li>Django</li><li>Django REST Framework</li><li>Flask</li><li>FastAPI</li></ul></div>
+      <div class="sk"><h3>Databases</h3><ul><li>SQL</li><li>MySQL</li><li>mysql-connector</li></ul></div>
+      <div class="sk"><h3>Data analysis</h3><ul><li>NumPy</li><li>Pandas</li><li>Matplotlib</li></ul></div>
+      <div class="sk"><h3>Machine learning</h3><ul><li>scikit-learn</li></ul></div>
+      <div class="sk"><h3>Web</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li class="basic">React (basics)</li></ul></div>
+      <div class="sk"><h3>Tools</h3><ul><li>Git</li><li>GitHub</li><li>VS Code</li></ul></div>
+    </div>
+    <p class="legend">Dashed outline: working knowledge, still growing.</p>
+  </div>
+</section>
+
+<style>
+.gh{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:28px}
+.repo{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:18px 20px;text-decoration:none;transition:border-color .25s,transform .25s}
+.repo:hover{border-color:var(--accent);transform:translateY(-3px)}
+.repo b{font-family:var(--mono);font-size:.92rem;font-weight:500;color:var(--accent);word-break:break-all}
+.repo p{color:#aac0ca;font-size:.9rem;flex:1}
+.repo small{font-family:var(--mono);font-size:.74rem;color:var(--mute)}
+.ghnote{margin-top:22px;color:var(--mute);font-size:.92rem;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+</style>
+<section class="section" id="github">
+  <div class="wrap">
+    <span class="eyebrow">GitHub</span>
+    <h2>Six repositories in total.</h2>
+    <p class="lead">Three are featured above with full write-ups. The remaining repositories are listed here straight from GitHub, so this list stays current.</p>
+    <div class="gh" id="gh"><a class="repo" href="https://github.com/Manikantaiah-jangam/manikantaiah-jangam.github.io" target="_blank" rel="noopener"><b>manikantaiah-jangam.github.io</b><p>The source of this portfolio site.</p><small>HTML · CSS · JavaScript</small></a><a class="repo" href="https://github.com/Manikantaiah-jangam?tab=repositories" target="_blank" rel="noopener"><b>More repositories</b><p>The rest of the list loads from GitHub when this page is live.</p><small>github.com/Manikantaiah-jangam</small></a></div>
+    <p class="ghnote" id="ghnote"><a class="btn" href="https://github.com/Manikantaiah-jangam?tab=repositories" target="_blank" rel="noopener">Browse all repositories on GitHub</a></p>
+  </div>
+</section>
+
+<style>
+.path{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;margin-top:30px}
+.tl{list-style:none;border-left:1px solid var(--line);padding-left:26px;display:grid;gap:26px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-31px;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.tl li:first-child::before{background:var(--signal)}
+.tl time{font-family:var(--mono);font-size:.78rem;color:var(--mute)}
+.tl h3{font-size:1.15rem;font-weight:700;margin:2px 0}
+.tl p{color:#aac0ca;font-size:.93rem}
+.side{display:grid;gap:18px;align-content:start}
+.box{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:22px}
+.box h3{font-family:var(--mono);font-size:.8rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.box ul{list-style:none;display:grid;gap:8px;font-size:.95rem}
+.box.win{border-color:#6b4e22;background:linear-gradient(180deg,#1b1a14,var(--panel))}
+.box.win h3{color:var(--signal)}
+@media (max-width:820px){.path{grid-template-columns:1fr}}
+</style>
+<section class="section" id="path">
+  <div class="wrap">
+    <span class="eyebrow">Education and recognition</span>
+    <h2>Where I studied and what I have earned.</h2>
+    <div class="path">
+      <ol class="tl">
+        <li><time>2022 – 2026</time><h3>B.Tech, Computer Science and Design</h3><p>Santhiram Engineering College</p></li>
+        <li><time>2020 – 2022</time><h3>Intermediate (MPC)</h3><p>Smt. Theresa Junior College, Atmakur · 632 / 1000</p></li>
+        <li><time>2019 – 2020</time><h3>SSC</h3><p>Sri Guru Raja E.M. High School, Nandyal · GPA 9.9</p></li>
+      </ol>
+      <div class="side">
+        <div class="box win"><h3>Achievement</h3><ul><li>Qualified Round 2 of TCS CodeVita Season 13 and ranked 1213 globally.</li></ul></div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.show{position:relative;margin-top:30px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;scrollbar-width:none;border-radius:18px}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--line);background:var(--panel);border-radius:18px;overflow:hidden}
+.cimg{position:relative;aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#0f2634 0 12px,#0c2230 12px 24px);display:grid;place-items:center;text-align:center;padding:20px}
+.cimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.cimg .ph{font-family:var(--mono);font-size:.8rem;color:var(--mute);display:grid;gap:10px;justify-items:center}
+.cimg .ph svg{width:46px;height:46px;stroke:var(--accent);fill:none;stroke-width:1.6}
+.slide.has .ph{display:none}
+.cinfo{padding:28px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.cinfo small{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.cinfo h3{font-size:1.5rem;font-weight:700}
+.cinfo p{color:#aac0ca;font-size:.95rem}
+.soon{align-self:flex-start;font-family:var(--mono);font-size:.7rem;padding:4px 10px;border-radius:999px;border:1px dashed rgba(255,180,84,.5);color:var(--signal)}
+.slide.has .soon{display:none}
+.sbtn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(7,18,25,.85);color:var(--ink);font-size:1.3rem;cursor:pointer;transition:border-color .2s,background .2s;z-index:2}
+.sbtn:hover{border-color:var(--accent);background:var(--panel2)}
+.sbtn.prev{left:-14px}.sbtn.next{right:-14px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:18px}
+.dot{width:9px;height:9px;border-radius:50%;border:0;background:var(--line);cursor:pointer;transition:width .3s,background .3s;padding:0}
+.dot[aria-current="true"]{width:28px;border-radius:6px;background:var(--accent)}
+@media (max-width:760px){.slide{grid-template-columns:1fr}.sbtn.prev{left:6px}.sbtn.next{right:6px}}
+</style>
+<section class="section" id="certs">
+  <div class="wrap">
+    <span class="eyebrow">Certificates</span>
+    <h2>Credentials, one slide at a time.</h2>
+    <p class="lead">Certificate scans are added here as I collect them. Use the arrows, the dots or your keyboard to move between slides.</p>
+    <div class="show" role="region" aria-roledescription="carousel" aria-label="Certificates">
+      <div class="slides" id="slides" tabindex="0">
+        <figure class="slide"><div class="cimg"><div class="ph"><svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="26" rx="3"/><path d="M14 18h20M14 24h12"/><circle cx="34" cy="33" r="6"/></svg>Certificate scan coming soon</div><img src="certs/full-stack-aicte.jpg" alt="Full Stack certificate, AICTE EduSkills" loading="lazy" onload="this.closest('.slide').classList.add('has')" onerror="this.remove()"></div><figcaption class="cinfo"><small>AICTE · EduSkills</small><h3>Full Stack Web Development</h3><p>Full stack web development training.</p><span class="soon">Scan coming soon</span></figcaption></figure>
+        <figure class="slide"><div class="cimg"><div class="ph"><svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="26" rx="3"/><path d="M14 18h20M14 24h12"/><circle cx="34" cy="33" r="6"/></svg>Certificate scan coming soon</div><img src="certs/web-development-aicte.jpg" alt="Web Development certificate, AICTE" loading="lazy" onload="this.closest('.slide').classList.add('has')" onerror="this.remove()"></div><figcaption class="cinfo"><small>AICTE · EduSkills</small><h3>Web Development</h3><p>Web development training.</p><span class="soon">Scan coming soon</span></figcaption></figure>
+        <figure class="slide"><div class="cimg"><div class="ph"><svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="26" rx="3"/><path d="M14 18h20M14 24h12"/><circle cx="34" cy="33" r="6"/></svg>Certificate scan coming soon</div><img src="certs/ai-ml-smartbridge.jpg" alt="Artificial Intelligence and Machine Learning certificate, Smart Bridge" loading="lazy" onload="this.closest('.slide').classList.add('has')" onerror="this.remove()"></div><figcaption class="cinfo"><small>Smart Bridge</small><h3>Artificial Intelligence and Machine Learning</h3><p>Artificial intelligence and machine learning training.</p><span class="soon">Scan coming soon</span></figcaption></figure>
+        <figure class="slide"><div class="cimg"><div class="ph"><svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="26" rx="3"/><path d="M14 18h20M14 24h12"/><circle cx="34" cy="33" r="6"/></svg>Certificate scan coming soon</div><img src="certs/ai-data-quality-pmkvy.jpg" alt="AI-Data Quality Analyst certificate, PMKVY" loading="lazy" onload="this.closest('.slide').classList.add('has')" onerror="this.remove()"></div><figcaption class="cinfo"><small>PMKVY</small><h3>AI-Data Quality Analyst</h3><p>Skill certification under PMKVY.</p><span class="soon">Scan coming soon</span></figcaption></figure>
+        <figure class="slide"><div class="cimg"><div class="ph"><svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="26" rx="3"/><path d="M14 18h20M14 24h12"/><circle cx="34" cy="33" r="6"/></svg>Certificate scan coming soon</div><img src="certs/codevita-season-13.jpg" alt="TCS CodeVita Season 13 Round 2 certificate" loading="lazy" onload="this.closest('.slide').classList.add('has')" onerror="this.remove()"></div><figcaption class="cinfo"><small>TCS · CodeVita Season 13</small><h3>Round 2 qualifier, global rank 1213</h3><p>Qualified for Round 2 of TCS CodeVita Season 13.</p><span class="soon">Scan coming soon</span></figcaption></figure>
+      </div>
+      <button class="sbtn prev" id="sprev" type="button" aria-label="Previous certificate">‹</button>
+      <button class="sbtn next" id="snext" type="button" aria-label="Next certificate">›</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<style>
+.contact{margin-top:96px;border-top:1px solid var(--line);background:var(--panel);padding:76px 0 56px}
+.contact h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.03em;max-width:16ch;margin:10px 0 18px}
+.contact p{color:#c4d6de;max-width:52ch}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:30px}
+.lk{display:block;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:16px 18px;text-decoration:none;transition:border-color .2s,transform .2s}
+.lk:hover{border-color:var(--accent);transform:translateY(-3px)}
+.lk small{display:block;font-family:var(--mono);font-size:.72rem;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.lk span{display:block;font-weight:600;word-break:break-all}
+.copy{margin-top:16px;font-family:var(--body);cursor:pointer}
+footer{margin-top:54px;color:var(--mute);font-size:.84rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h2>Hiring for Python, Django or data work? Let us talk.</h2>
+    <p>Email is the fastest way to reach me.</p>
+    <div class="links">
+      <a class="lk" href="mailto:jangammanikanta45@gmail.com"><small>Email</small><span>jangammanikanta45@gmail.com</span></a>
+      <a class="lk" href="tel:+918309066589"><small>Phone</small><span>+91 83090 66589</span></a>
+      <a class="lk" href="https://github.com/Manikantaiah-jangam" target="_blank" rel="noopener"><small>GitHub</small><span>Manikantaiah-jangam</span></a>
+      <a class="lk" href="https://linkedin.com/in/manikantaiahjangam-44729932a" target="_blank" rel="noopener"><small>LinkedIn</small><span>manikantaiahjangam</span></a>
+    </div>
+    <button class="btn copy" id="copy" type="button">Copy email address</button>
+    <footer><span>© <span id="yr">2026</span> Manikantaiah Jangam</span><span>Built with HTML, CSS and JavaScript. No frameworks.</span></footer>
+  </div>
+</section>
+
+<style>
+.guide{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:12px;pointer-events:none}
+.guide>*{pointer-events:auto}
+.bubble{position:relative;width:min(310px,calc(100vw - 36px));background:var(--panel);border:1px solid #2b5a73;border-radius:16px 16px 4px 16px;padding:16px 16px 14px;box-shadow:0 18px 50px rgba(0,0,0,.55);transform-origin:100% 100%;transition:opacity .3s,transform .3s}
+.bubble[hidden]{display:none}
+.bubble.pop{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{opacity:0;transform:scale(.85) translateY(10px)}}
+.gtxt{font-size:.93rem;line-height:1.5;color:#d6e5ea;padding-right:18px;min-height:4.4em}
+.gx{position:absolute;top:8px;right:10px;background:none;border:0;color:var(--mute);font-size:1.2rem;line-height:1;cursor:pointer;padding:2px 6px;border-radius:6px}
+.gx:hover{color:var(--ink)}
+.gnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.gnav span{font-family:var(--mono);font-size:.72rem;color:var(--mute)}
+.gnav button{font-family:var(--body);font-weight:600;font-size:.82rem;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer;transition:background .2s,border-color .2s}
+.gnav button:hover{border-color:var(--accent)}
+.gnav button.primary{background:var(--accent);color:#04201d;border-color:var(--accent)}
+.gnav button:disabled{opacity:.4;cursor:default}
+.rider{position:relative;width:104px;height:122px;background:none;border:0;cursor:pointer;padding:0;animation:hover 3.6s ease-in-out infinite;transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes hover{50%{transform:translateY(-9px)}}
+.rider .pod{position:absolute;left:6px;top:0;width:92px;height:92px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 25%,#2a8f94,#10343f 70%);border:3px solid var(--accent);box-shadow:0 0 0 4px rgba(79,209,197,.18),0 12px 30px rgba(0,0,0,.5)}
+.rider .pod img{position:absolute;inset:0;opacity:0;transition:opacity .5s,transform .5s;width:100%;height:100%;object-fit:cover;object-position:50% 6%;display:block;transform:scale(1.02);transform-origin:50% 30%}
+.rider .pod img.on{opacity:1;transform:scale(1.12)}
+.rider .jet{position:absolute;left:50%;bottom:0;width:64px;height:24px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse,rgba(255,180,84,.85),rgba(255,180,84,0) 70%);filter:blur(3px);animation:jet .7s ease-in-out infinite alternate}
+@keyframes jet{to{transform:translateX(-50%) scale(1.25,.7);opacity:.6}}
+.rider .ring{position:absolute;left:0;top:-6px;width:104px;height:104px;border-radius:50%;border:2px dashed rgba(79,209,197,.5);animation:spin 14s linear infinite}
+.rider .lines{position:absolute;right:104%;top:30px;display:grid;gap:9px;opacity:0;transition:opacity .2s}
+.rider .lines i{display:block;height:2px;width:46px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--accent))}
+.rider .lines i:nth-child(2){width:30px;margin-left:16px}.rider .lines i:nth-child(3){width:38px;margin-left:8px}
+.guide.riding .rider{transform:rotate(-9deg) translateX(-6px)}
+.guide.riding .lines{opacity:1}
+.guide.riding .jet{animation-duration:.25s}
+.rider:hover .pod{border-color:var(--signal)}
+@media (max-width:640px){.guide{right:10px;bottom:10px}.rider{width:80px;height:96px}.rider .pod{width:70px;height:70px;left:5px}.rider .ring{width:80px;height:80px}.rider .jet{width:48px}}
+@media print{.guide{display:none}}
+</style>
+<aside class="guide" id="guide" aria-label="Portfolio tour guide">
+  <div class="bubble pop" id="bubble" role="status" aria-live="polite">
+    <button class="gx" id="gx" type="button" aria-label="Hide guide message">×</button>
+    <p class="gtxt" id="gtxt">Hi, I'm Manikantaiah. Hop on and I'll ride you through my work in about a minute.</p>
+    <div class="gnav"><button id="gprev" type="button">Back</button><span id="gstop">Stop 1 of 8</span><button id="gnext" class="primary" type="button">Start ride</button></div>
+  </div>
+  <button class="rider" id="rider" type="button" aria-label="Show or hide the tour guide">
+    <span class="ring" aria-hidden="true"></span>
+    <span class="lines" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="pod"><img class="av on" id="av0" src="guide-avatar-stylish.png" alt="Cartoon avatar of Manikantaiah, your tour guide" width="520" height="650"><img class="av" id="av1" src="guide-avatar.png" alt="" width="520" height="650"></span>
+    <span class="jet" aria-hidden="true"></span>
+  </button>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $=function(s,r){return (r||document).querySelector(s)};
+
+/* scroll progress */
+var bar=$('#progress');
+function prog(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%'}
+addEventListener('scroll',prog,{passive:true});prog();
+$('#yr').textContent=new Date().getFullYear();
+
+/* role rotator */
+var roles=['Python Developer','Django Developer','Data Analyst'],ri=0,rot=$('#rot');
+if(!reduce){setInterval(function(){rot.style.opacity=0;setTimeout(function(){ri=(ri+1)%roles.length;rot.textContent=roles[ri];rot.style.opacity=1},220)},2600);rot.style.transition='opacity .22s'}
+
+/* canvas helper */
+function setup(c){var d=Math.min(devicePixelRatio||1,2),r=c.getBoundingClientRect();c.width=Math.max(1,r.width*d);c.height=Math.max(1,r.height*d);var x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return{x:x,w:r.width,h:r.height}}
+
+/* hero neural field */
+(function(){
+var c=$('#net'),s,nodes=[],pulses=[],mouse={x:-999,y:-999},raf;
+function init(){s=setup(c);var n=Math.round(Math.min(95,Math.max(34,s.w*s.h/14000)));nodes=[];for(var i=0;i<n;i++)nodes.push({x:Math.random()*s.w,y:Math.random()*s.h,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,r:1.2+Math.random()*1.8})}
+function frame(){
+  var x=s.x,W=s.w,H=s.h,D=125;x.clearRect(0,0,W,H);
+  for(var i=0;i<nodes.length;i++){var a=nodes[i];
+    if(!reduce){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+      var dx=a.x-mouse.x,dy=a.y-mouse.y,dd=dx*dx+dy*dy;if(dd<14000){var f=(1-dd/14000)*.9;a.x+=dx*f*.03;a.y+=dy*f*.03}}
+    for(var j=i+1;j<nodes.length;j++){var b=nodes[j],ex=a.x-b.x,ey=a.y-b.y,e=Math.sqrt(ex*ex+ey*ey);
+      if(e<D){x.strokeStyle='rgba(79,209,197,'+(.34*(1-e/D))+')';x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();
+        if(!reduce&&pulses.length<18&&Math.random()<.0009)pulses.push({a:a,b:b,t:0})}}
+    var md=Math.hypot(a.x-mouse.x,a.y-mouse.y);if(md<150){x.strokeStyle='rgba(255,180,84,'+(.5*(1-md/150))+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(mouse.x,mouse.y);x.stroke()}
+    x.fillStyle='rgba(168,236,228,.85)';x.beginPath();x.arc(a.x,a.y,a.r,0,6.283);x.fill()}
+  for(var k=pulses.length-1;k>=0;k--){var p=pulses[k];p.t+=.018;if(p.t>=1){pulses.splice(k,1);continue}
+    var px=p.a.x+(p.b.x-p.a.x)*p.t,py=p.a.y+(p.b.y-p.a.y)*p.t;x.fillStyle='rgba(255,180,84,.95)';x.shadowColor='#ffb454';x.shadowBlur=12;x.beginPath();x.arc(px,py,2.6,0,6.283);x.fill();x.shadowBlur=0}
+  if(!reduce)raf=requestAnimationFrame(frame)}
+init();frame();
+addEventListener('resize',function(){cancelAnimationFrame(raf);init();frame()});
+c.parentNode.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top});
+c.parentNode.addEventListener('pointerleave',function(){mouse.x=mouse.y=-999});
+})();
+
+/* generated project covers */
+var arts={
+bits:function(s,t){var x=s.x,W=s.w,H=s.h,cs=22,cols=Math.ceil(W/cs),rows=Math.ceil(H/cs);x.fillStyle='#0b1c27';x.fillRect(0,0,W,H);x.font='11px JetBrains Mono, monospace';x.textAlign='center';x.textBaseline='middle';
+ for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){var u=c/cols,v=r/rows,lum=.5+.5*Math.sin(u*5+v*3+t*.0004),val=Math.round(40+lum*190),bit=val&1,flip=Math.sin(c*12.9+r*78.2+Math.floor(t/900))>.82;
+  x.fillStyle='rgba(79,209,197,'+(.06+lum*.2)+')';x.fillRect(c*cs+1,r*cs+1,cs-2,cs-2);
+  x.fillStyle=flip?'#ffb454':'rgba(190,235,230,'+(.35+lum*.5)+')';x.fillText(flip?(1-bit):bit,c*cs+cs/2,r*cs+cs/2+1)}},
+net:function(s,t){var x=s.x,W=s.w,H=s.h,L=[4,6,5,3,5],g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#0b1c27');g.addColorStop(1,'#10303f');x.fillStyle=g;x.fillRect(0,0,W,H);
+ var pts=L.map(function(n,i){var cx=W*(.12+i*.19),arr=[];for(var k=0;k<n;k++)arr.push({x:cx,y:H*(.5+(k-(n-1)/2)*(.62/Math.max(n-1,1))*(n>3?1:1.5)*.9)});return arr});
+ for(var i=0;i<pts.length-1;i++)pts[i].forEach(function(a,ai){pts[i+1].forEach(function(b,bi){var ph=(t*.0007+i*.5+ai*.13+bi*.07)%1;x.strokeStyle='rgba(79,209,197,.16)';x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();
+   if((ai+bi+i)%3===0){x.fillStyle='rgba(255,180,84,.9)';x.beginPath();x.arc(a.x+(b.x-a.x)*ph,a.y+(b.y-a.y)*ph,2,0,6.283);x.fill()}})});
+ pts.forEach(function(col,i){col.forEach(function(p,k){var on=Math.sin(t*.002+i*1.3+k)>.2;x.fillStyle=on?'#7ae6db':'#1f5864';x.beginPath();x.arc(p.x,p.y,i===pts.length-1?7:5,0,6.283);x.fill()})});
+ x.font='10px JetBrains Mono, monospace';x.fillStyle='rgba(190,235,230,.7)';x.textAlign='center';['image','MobileNetV2','Dense 128','Dropout','5 breeds'].forEach(function(n,i){x.fillText(n,W*(.12+i*.19),H-56)})},
+rows:function(s,t){var x=s.x,W=s.w,H=s.h,g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b1c27');g.addColorStop(1,'#10303f');x.fillStyle=g;x.fillRect(0,0,W,H);
+ var rh=34,top=44,n=Math.floor((H-top-76)/rh),cw=[.16,.46,.2],hi=Math.floor(t/1100)%n,kw=['INSERT','SELECT','UPDATE','DELETE'],q=kw[Math.floor(t/1100)%4],names=['A. Reddy','S. Khan','P. Rao','M. Devi','K. Naidu','R. Babu','L. Rani'];
+ x.font='11px JetBrains Mono, monospace';x.textBaseline='middle';x.textAlign='left';x.fillStyle='rgba(143,169,182,.9)';x.fillText('id',W*.08,24);x.fillText('name',W*.08+W*.16,24);x.fillText('marks',W*.08+W*.62,24);
+ for(var i=0;i<n;i++){var y=top+i*rh,on=i===hi;x.fillStyle=on?'rgba(79,209,197,.2)':'rgba(255,255,255,.03)';x.fillRect(W*.06,y,W*.88,rh-6);if(on){x.fillStyle='#4fd1c5';x.fillRect(W*.06,y,3,rh-6)}
+  x.fillStyle=on?'#e8f3f6':'rgba(190,215,225,.7)';x.fillText(String(101+i),W*.08,y+rh/2-3);x.fillText(names[i%names.length],W*.08+W*.16,y+rh/2-3);x.fillText(String(60+((i*13)%38)),W*.08+W*.62,y+rh/2-3)}
+ x.fillStyle='#ffb454';x.font='12px JetBrains Mono, monospace';x.fillText(q+(q==='SELECT'?' * FROM students':q==='INSERT'?' INTO students':q==='UPDATE'?' students SET marks=%s':' FROM students WHERE id=%s'),W*.08,H-52)}
+};
+var covers=[];
+document.querySelectorAll('canvas[data-art]').forEach(function(c){
+  var o={c:c,f:arts[c.dataset.art],s:setup(c),vis:false,raf:0};covers.push(o);
+  function draw(t){if(!o.vis)return;o.f(o.s,t);if(!reduce)o.raf=requestAnimationFrame(draw)}
+  o.draw=draw;o.f(o.s,3000);
+  new IntersectionObserver(function(e){o.vis=e[0].isIntersecting;cancelAnimationFrame(o.raf);if(o.vis&&!reduce)o.raf=requestAnimationFrame(draw)}).observe(c);
+});
+addEventListener('resize',function(){covers.forEach(function(o){o.s=setup(o.c);o.f(o.s,3000)})});
+
+/* card tilt (vanilla-tilt) */
+if(!reduce&&window.VanillaTilt&&matchMedia('(hover:hover)').matches)VanillaTilt.init(document.querySelectorAll('[data-tilt]'),{max:4,speed:600,glare:true,'max-glare':.1,scale:1.01});
+
+/* ticker */
+var tk=['Python','Django','Django REST Framework','Flask','FastAPI','SQL','MySQL','NumPy','Pandas','Matplotlib','scikit-learn','HTML','CSS','JavaScript','React','Git'];
+$('#track').innerHTML=tk.concat(tk).map(function(t){return '<span>'+t+'</span>'}).join('');
+
+/* code evidence tabs */
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function hl(t){return esc(t).replace(/(#.*$)/gm,'<span class="c">$1</span>').replace(/("[^"\n]*")/g,'<span class="s">$1</span>').replace(/\b(def|return|import|from|with|as|if|is|not|and|None|except|try|finally|True|False)\b/g,'<span class="k">$1</span>').replace(/\b(encrypt_and_digest|sha256|b64encode|execute|commit|rollback|Sequential|Dense|Dropout|GlobalAveragePooling2D|MobileNetV2|compile|fit|AES\.new|get_connection)\b/g,'<span class="f">$1</span>')}
+var ev=[
+ {h:'AES-256-GCM before embedding',p:'From stego_utils.py in GetStego. The key is hashed to 32 bytes, the message is encrypted and authenticated, and the nonce, tag and ciphertext are packed together. Next iteration: derive the key with a salted KDF such as PBKDF2.',c:'def _derive_key(key: str) -> bytes:\n    return hashlib.sha256(key.encode()).digest()\n\ndef encrypt_msg(message: str, key: str) -> str:\n    cipher = AES.new(_derive_key(key), AES.MODE_GCM)\n    nonce = cipher.nonce\n    ciphertext, tag = cipher.encrypt_and_digest(message.encode())\n    return base64.b64encode(nonce + tag + ciphertext).decode()'},
+ {h:'Parameterised SQL with rollback',p:'From student_management_system.py. Values are passed separately from the SQL text, so input cannot change the query. A failed write is rolled back and the connection is always closed.',c:'con = get_connection()\nwith con.cursor() as cur:\n    cur.execute(\n        "UPDATE students SET marks = %s WHERE id = %s",\n        (marks, student_id)\n    )\ncon.commit()\n\nexcept mysql.connector.Error as err:\n    if con is not None and con.is_connected():\n        con.rollback()\nfinally:\n    if con is not None and con.is_connected():\n        con.close()'},
+ {h:'Frozen MobileNetV2 with a custom head',p:'From train.py in Dog Breed Identification. The pretrained base is frozen, and only the small head on top is trained for five breeds.',c:'base_model.trainable = False\n\nmodel = models.Sequential([\n    base_model,\n    layers.GlobalAveragePooling2D(),\n    layers.Dense(128, activation=\'relu\'),\n    layers.Dropout(0.5),\n    layers.Dense(train_generator.num_classes, activation=\'softmax\')\n])'}];
+var pane=$('#pane'),tabs=document.querySelectorAll('.tab');
+function show(i){tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i)});var e=ev[i];pane.setAttribute('aria-labelledby','t'+i);pane.innerHTML='';var d=document.createElement('div');d.className='pane';d.style.padding='0';d.innerHTML='<h3>'+e.h+'</h3><p>'+e.p+'</p><pre><code>'+hl(e.c)+'</code></pre>';pane.appendChild(d)}
+tabs.forEach(function(t,k){t.addEventListener('click',function(){show(k)})});show(0);
+
+/* GSAP: hero, reveals, counters */
+if(window.gsap&&!reduce){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from('.hero h1 .w>span',{yPercent:115,duration:1,stagger:.08,ease:'power4.out'});
+  gsap.from('.frame',{scale:.9,rotate:-3,opacity:0,duration:1.2,ease:'power3.out',delay:.15});
+  gsap.from('.fchip,.badge',{scale:.4,opacity:0,duration:.8,stagger:.12,ease:'back.out(2)',delay:.7});
+  gsap.utils.toArray('.reveal').forEach(function(el){gsap.from(el,{y:38,opacity:.3,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}})});
+  gsap.utils.toArray('.section h2').forEach(function(el){gsap.from(el,{y:26,opacity:.3,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}})});
+  gsap.utils.toArray('.sk').forEach(function(el,i){gsap.from(el,{y:30,opacity:.3,duration:.7,delay:i*.07,ease:'power3.out',scrollTrigger:{trigger:'.skills',start:'top 92%',once:true}})});
+  gsap.utils.toArray('.tl li').forEach(function(el,i){gsap.from(el,{x:-24,opacity:.3,duration:.7,delay:i*.1,ease:'power3.out',scrollTrigger:{trigger:'.tl',start:'top 92%',once:true}})});
+  document.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,o={v:0};ScrollTrigger.create({trigger:el,start:'top 95%',once:true,onEnter:function(){gsap.to(o,{v:end,duration:1.6,ease:'power2.out',onUpdate:function(){el.textContent=Math.round(o.v)}})}})});
+}
+
+/* LSB lab */
+var base=[[24,98,120],[41,140,152],[79,209,197],[122,230,219],[16,60,82],[58,120,160],[200,150,84],[255,180,84]];
+function pad(n){return String(n).padStart(3,' ')}
+function lab(){
+  var raw=$('#msg').value.slice(0,3),bits='';
+  for(var i=0;i<raw.length;i++)bits+=(raw.charCodeAt(i)&255).toString(2).padStart(8,'0');
+  $('#bits').innerHTML='bits: '+(bits?bits.split('').map(function(b,i){return '<b>'+b+'</b>'+((i%8===7)?' ':'')}).join(''):'(type something)');
+  var out='',maxd=0,changed=0;
+  for(var p=0;p<8;p++){var o=base[p],n=[],ch='';
+    for(var k=0;k<3;k++){var idx=p*3+k,v=o[k],nv=v;
+      if(idx<bits.length){nv=(v&~1)|Number(bits[idx])}
+      var hit=nv!==v;if(hit)changed++;maxd=Math.max(maxd,Math.abs(nv-v));n.push(nv);
+      ch+='<div class="ch"><span>'+'RGB'[k]+' '+pad(v)+'</span><b class="'+(hit?'hit':'')+'">→ '+pad(nv)+'</b></div>'}
+    out+='<div class="px"><div class="sw"><i style="background:rgb('+o.join(',')+')"></i><i style="background:rgb('+n.join(',')+')"></i></div>'+ch+'</div>'}
+  $('#pixels').innerHTML=out;
+  $('#verdict').textContent=bits.length?('Channels changed: '+changed+' of 24. Largest change in any channel: '+maxd+' out of 255.'):'Nothing embedded yet.'}
+$('#msg').addEventListener('input',lab);lab();
+
+
+/* tour guide */
+(function(){
+var stops=[
+ {id:'top',t:"Hi, I'm Manikantaiah. Hop on and I'll ride you through my work in about a minute."},
+ {id:'work',t:"Three projects, all with public source. Start with GetStego: it hides AES-encrypted messages inside images, audio and video."},
+ {id:'proof',t:"Don't take my word for it. Every claim here links to the exact file in my repository."},
+ {id:'tracks',t:"Python and Django roles come first, data analysis second. Here is what I have built for each."},
+ {id:'lab',t:"Try this one. Type up to three characters and watch the bits hide inside the colour channels."},
+ {id:'skills',t:"My stack, grouped by what it does. Dashed tags are still growing."},
+ {id:'github',t:"Six repositories in total. The ones not featured above are listed here, straight from GitHub."},
+ {id:'path',t:"B.Tech in Computer Science and Design, a global rank of 1213 in TCS CodeVita and four certifications."},
+ {id:'certs',t:"Certificates go here as slides. I am adding the scans as I collect them."},
+ {id:'contact',t:"That is the ride. Email is the fastest way to reach me, and I would like to hear about your role."}];
+var g=document.getElementById('guide'),bub=document.getElementById('bubble'),txt=document.getElementById('gtxt'),
+    st=document.getElementById('gstop'),nx=document.getElementById('gnext'),pv=document.getElementById('gprev'),
+    cur=-1,started=false,busy=false,tm;
+function pos(i){var el=document.getElementById(stops[i].id);return el?el.getBoundingClientRect().top:1e9}
+function current(){var k=0;for(var i=0;i<stops.length;i++){if(pos(i)<innerHeight*.45)k=i}return k}
+function say(i,pop){if(i===cur&&!pop)return;cur=i;txt.textContent=stops[i].t;var A=document.getElementById('av0'),B=document.getElementById('av1');(i%2?B:A).classList.add('on');(i%2?A:B).classList.remove('on');st.textContent='Stop '+(i+1)+' of '+stops.length;
+  pv.disabled=i===0;nx.textContent=!started?'Start ride':(i===stops.length-1?'Back to start':'Next stop');
+  if(pop&&!reduce){bub.classList.remove('pop');void bub.offsetWidth;bub.classList.add('pop')}}
+function go(i){busy=true;g.classList.add('riding');started=true;
+  var el=document.getElementById(stops[i].id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+  bub.hidden=false;say(i,true);clearTimeout(tm);tm=setTimeout(function(){busy=false;g.classList.remove('riding')},reduce?0:1100)}
+nx.addEventListener('click',function(){var i=started?cur:0;if(!started){go(started?cur+1:1);return}go(i===stops.length-1?0:i+1)});
+pv.addEventListener('click',function(){go(Math.max(0,cur-1))});
+document.getElementById('gx').addEventListener('click',function(){bub.hidden=true});
+document.getElementById('rider').addEventListener('click',function(){bub.hidden=!bub.hidden;if(!bub.hidden)say(current(),true)});
+var lastY=scrollY,rt;
+addEventListener('scroll',function(){
+  if(Math.abs(scrollY-lastY)>6){g.classList.add('riding');clearTimeout(rt);rt=setTimeout(function(){if(!busy)g.classList.remove('riding')},220)}
+  lastY=scrollY;if(started&&!busy){var c=current();if(c!==cur)say(c,true)}},{passive:true});
+say(0,false);
+})();
+
+
+/* certificate slideshow */
+(function(){
+var sl=document.getElementById('slides'),dots=document.getElementById('dots'),n=sl.children.length,idx=0,timer;
+for(var i=0;i<n;i++){(function(i){var d=document.createElement('button');d.type='button';d.className='dot';d.setAttribute('aria-label','Go to certificate '+(i+1));d.addEventListener('click',function(){to(i)});dots.appendChild(d)})(i)}
+function mark(){idx=Math.round(sl.scrollLeft/sl.clientWidth);if(idx<0)idx=0;if(idx>n-1)idx=n-1;[].forEach.call(dots.children,function(d,k){d.setAttribute('aria-current',k===idx)})}
+function to(i){idx=(i+n)%n;sl.scrollTo({left:idx*(sl.firstElementChild.getBoundingClientRect().width+18),behavior:reduce?'auto':'smooth'});mark()}
+document.getElementById('sprev').addEventListener('click',function(){to(idx-1);stop()});
+document.getElementById('snext').addEventListener('click',function(){to(idx+1);stop()});
+sl.addEventListener('scroll',function(){clearTimeout(sl._t);sl._t=setTimeout(mark,80)},{passive:true});
+sl.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){to(idx+1);stop();e.preventDefault()}if(e.key==='ArrowLeft'){to(idx-1);stop();e.preventDefault()}});
+function stop(){clearInterval(timer);timer=0}
+function start(){if(reduce||timer)return;timer=setInterval(function(){to(idx+1)},5500)}
+var box=sl.parentNode;box.addEventListener('pointerenter',stop);box.addEventListener('focusin',stop);box.addEventListener('pointerleave',start);
+new IntersectionObserver(function(e){e[0].isIntersecting?start():stop()}).observe(box);
+mark();
+})();
+
+/* remaining GitHub repositories (loads on the live site) */
+(function(){
+var featured=['student_management_system','getstego-steganography-system','dog-breed-identification'];
+var box=document.getElementById('gh');
+try{
+fetch('https://api.github.com/users/Manikantaiah-jangam/repos?per_page=100&sort=updated').then(function(r){return r.ok?r.json():Promise.reject()}).then(function(list){
+  var rest=list.filter(function(r){return !r.fork&&featured.indexOf(r.name.toLowerCase())<0});
+  if(!rest.length)return;
+  box.innerHTML=rest.map(function(r){return '<a class="repo" href="'+r.html_url+'" target="_blank" rel="noopener"><b>'+r.name.replace(/</g,'&lt;')+'</b><p>'+(r.description?r.description.replace(/</g,'&lt;'):'Source code on GitHub.')+'</p><small>'+(r.language||'Mixed')+'</small></a>'}).join('')
+}).catch(function(){})
+}catch(e){}
+})();
+
+/* copy email */
+$('#copy').addEventListener('click',function(){var b=this,t='jangammanikanta45@gmail.com';
+  try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'},function(){b.textContent=t})}catch(e){b.textContent=t}
+  setTimeout(function(){b.textContent='Copy email address'},2600)});
+})();
+</script>
+</body>
+</html>
